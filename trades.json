@@ -1,28 +1,28 @@
 [
   {
-    "id": "NASDAQ_1H_Trendline_26793.00_27371.14_25058.57",
+    "id": "NASDAQ_1H_Trendline_26765.00_27337.69_25046.94",
     "symbol": "NASDAQ",
     "timeframe": "1H",
     "strategy": "Trendline",
     "signal": "SELL",
-    "entry": "26793.00",
-    "sl": "27371.14",
-    "tp": "25058.57",
+    "entry": "26765.00",
+    "sl": "27337.69",
+    "tp": "25046.94",
     "status": "Active",
-    "trade_time": "29 Nov 09:29 am",
-    "time_identified": "2026-11-29 03:59:40"
+    "trade_time": "29 Nov 06:29 pm",
+    "time_identified": "2026-11-29 12:59:16"
   },
   {
-    "id": "S&P500_1H_Trendline_7316.50_7357.15_7194.54",
+    "id": "S&P500_1H_Trendline_7308.25_7351.85_7177.46",
     "symbol": "S&P500",
     "timeframe": "1H",
     "strategy": "Trendline",
     "signal": "SELL",
-    "entry": "7316.50",
-    "sl": "7357.15",
-    "tp": "7194.54",
+    "entry": "7308.25",
+    "sl": "7351.85",
+    "tp": "7177.46",
     "status": "Active",
-    "trade_time": "29 Nov 09:29 am",
-    "time_identified": "2026-11-29 03:59:40"
+    "trade_time": "29 Nov 06:29 pm",
+    "time_identified": "2026-11-29 12:59:16"
   }
 ]
