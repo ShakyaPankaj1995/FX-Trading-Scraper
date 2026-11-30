@@ -91830,5 +91830,31 @@
     "status": "Active",
     "trade_time": "30 Nov 08:10 am",
     "time_identified": "2026-11-30 02:41:14"
+  },
+  {
+    "id": "NASDAQ_15M_Trendline_26912.50_26830.27_27159.20",
+    "symbol": "NASDAQ",
+    "timeframe": "15M",
+    "strategy": "Trendline",
+    "signal": "BUY",
+    "entry": "26912.50",
+    "sl": "26830.27",
+    "tp": "27159.20",
+    "status": "Active",
+    "trade_time": "30 Nov 05:48 pm",
+    "time_identified": "2026-11-30 12:18:41"
+  },
+  {
+    "id": "XAUUSD_15M_Trendline_3670.80_3664.21_3690.57",
+    "symbol": "XAUUSD",
+    "timeframe": "15M",
+    "strategy": "Trendline",
+    "signal": "BUY",
+    "entry": "3670.80",
+    "sl": "3664.21",
+    "tp": "3690.57",
+    "status": "Active",
+    "trade_time": "30 Nov 05:48 pm",
+    "time_identified": "2026-11-30 12:18:41"
   }
 ]
