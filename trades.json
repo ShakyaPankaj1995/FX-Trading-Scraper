@@ -1,28 +1,41 @@
 [
   {
-    "id": "NASDAQ_1H_Trendline_26765.00_27337.69_25046.94",
+    "id": "NASDAQ_1H_Trendline_26945.75_27318.91_25826.27",
     "symbol": "NASDAQ",
     "timeframe": "1H",
     "strategy": "Trendline",
     "signal": "SELL",
-    "entry": "26765.00",
-    "sl": "27337.69",
-    "tp": "25046.94",
+    "entry": "26945.75",
+    "sl": "27318.91",
+    "tp": "25826.27",
     "status": "Active",
-    "trade_time": "30 Nov 02:39 am",
-    "time_identified": "2026-11-29 21:09:26"
+    "trade_time": "30 Nov 08:11 am",
+    "time_identified": "2026-11-30 02:41:14"
   },
   {
-    "id": "S&P500_1H_Trendline_7308.25_7351.85_7177.46",
-    "symbol": "S&P500",
-    "timeframe": "1H",
+    "id": "XAUUSD_5M_Trendline_3690.70_3684.19_3710.23",
+    "symbol": "XAUUSD",
+    "timeframe": "5M",
     "strategy": "Trendline",
-    "signal": "SELL",
-    "entry": "7308.25",
-    "sl": "7351.85",
-    "tp": "7177.46",
+    "signal": "BUY",
+    "entry": "3690.70",
+    "sl": "3684.19",
+    "tp": "3710.23",
     "status": "Active",
-    "trade_time": "30 Nov 02:39 am",
-    "time_identified": "2026-11-29 21:09:26"
+    "trade_time": "30 Nov 08:11 am",
+    "time_identified": "2026-11-30 02:41:14"
+  },
+  {
+    "id": "USDJPY_15M_Trendline_159.42101_159.33997_159.66000",
+    "symbol": "USDJPY",
+    "timeframe": "15M",
+    "strategy": "Trendline",
+    "signal": "BUY",
+    "entry": "159.42101",
+    "sl": "159.33997",
+    "tp": "159.66000",
+    "status": "Active",
+    "trade_time": "30 Nov 08:10 am",
+    "time_identified": "2026-11-30 02:41:14"
   }
 ]
