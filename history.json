@@ -91921,5 +91921,18 @@
     "status": "Active",
     "trade_time": "01 Dec 07:56 am",
     "time_identified": "2026-12-01 02:27:21"
+  },
+  {
+    "id": "XAUUSD_5M_Trendline_3636.10_3643.93_3620.40",
+    "symbol": "XAUUSD",
+    "timeframe": "5M",
+    "strategy": "Trendline",
+    "signal": "SELL",
+    "entry": "3636.10",
+    "sl": "3643.93",
+    "tp": "3620.40",
+    "status": "Active",
+    "trade_time": "02 Dec 01:11 am",
+    "time_identified": "2026-12-01 19:41:25"
   }
 ]

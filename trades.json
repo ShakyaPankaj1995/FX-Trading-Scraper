@@ -1,67 +1,15 @@
 [
   {
-    "id": "NASDAQ_5M_Trendline_27170.25_27194.95_27096.16",
-    "symbol": "NASDAQ",
-    "timeframe": "5M",
-    "strategy": "Trendline",
-    "signal": "SELL",
-    "entry": "27170.25",
-    "sl": "27194.95",
-    "tp": "27096.16",
-    "status": "Active",
-    "trade_time": "01 Dec 07:57 am",
-    "time_identified": "2026-12-01 02:27:21"
-  },
-  {
-    "id": "XAUUSD_1H_Trendline_3630.30_3604.45_3707.85",
+    "id": "XAUUSD_5M_Trendline_3636.10_3643.93_3620.40",
     "symbol": "XAUUSD",
-    "timeframe": "1H",
-    "strategy": "Trendline",
-    "signal": "BUY",
-    "entry": "3630.30",
-    "sl": "3604.45",
-    "tp": "3707.85",
-    "status": "Active",
-    "trade_time": "01 Dec 07:57 am",
-    "time_identified": "2026-12-01 02:27:21"
-  },
-  {
-    "id": "USDJPY_15M_Trendline_159.66400_159.74917_159.45300",
-    "symbol": "USDJPY",
-    "timeframe": "15M",
-    "strategy": "Trendline",
-    "signal": "SELL",
-    "entry": "159.66400",
-    "sl": "159.74917",
-    "tp": "159.45300",
-    "status": "Active",
-    "trade_time": "01 Dec 07:57 am",
-    "time_identified": "2026-12-01 02:27:21"
-  },
-  {
-    "id": "USDJPY_5M_Trendline_159.66400_159.69772_159.56285",
-    "symbol": "USDJPY",
     "timeframe": "5M",
     "strategy": "Trendline",
     "signal": "SELL",
-    "entry": "159.66400",
-    "sl": "159.69772",
-    "tp": "159.56285",
+    "entry": "3636.10",
+    "sl": "3643.93",
+    "tp": "3620.40",
     "status": "Active",
-    "trade_time": "01 Dec 07:57 am",
-    "time_identified": "2026-12-01 02:27:21"
-  },
-  {
-    "id": "EURUSD_15M_Trendline_1.08956_1.08976_1.08898",
-    "symbol": "EURUSD",
-    "timeframe": "15M",
-    "strategy": "Trendline",
-    "signal": "SELL",
-    "entry": "1.08956",
-    "sl": "1.08976",
-    "tp": "1.08898",
-    "status": "Active",
-    "trade_time": "01 Dec 07:56 am",
-    "time_identified": "2026-12-01 02:27:21"
+    "trade_time": "02 Dec 01:11 am",
+    "time_identified": "2026-12-01 19:41:25"
   }
 ]
