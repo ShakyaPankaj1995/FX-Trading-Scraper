@@ -91934,5 +91934,18 @@
     "status": "Active",
     "trade_time": "02 Dec 01:11 am",
     "time_identified": "2026-12-01 19:41:25"
+  },
+  {
+    "id": "NASDAQ_5M_Trendline_27350.50_27239.79_27553.00",
+    "symbol": "NASDAQ",
+    "timeframe": "5M",
+    "strategy": "Trendline",
+    "signal": "BUY",
+    "entry": "27350.50",
+    "sl": "27239.79",
+    "tp": "27553.00",
+    "status": "Active",
+    "trade_time": "02 Dec 09:16 pm",
+    "time_identified": "2026-12-02 15:47:06"
   }
 ]

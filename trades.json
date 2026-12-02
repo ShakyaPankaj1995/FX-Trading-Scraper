@@ -1,15 +1,15 @@
 [
   {
-    "id": "XAUUSD_5M_Trendline_3636.10_3643.93_3620.40",
-    "symbol": "XAUUSD",
+    "id": "NASDAQ_5M_Trendline_27350.50_27239.79_27553.00",
+    "symbol": "NASDAQ",
     "timeframe": "5M",
     "strategy": "Trendline",
-    "signal": "SELL",
-    "entry": "3636.10",
-    "sl": "3643.93",
-    "tp": "3620.40",
+    "signal": "BUY",
+    "entry": "27350.50",
+    "sl": "27239.79",
+    "tp": "27553.00",
     "status": "Active",
-    "trade_time": "02 Dec 01:11 am",
-    "time_identified": "2026-12-01 19:41:25"
+    "trade_time": "02 Dec 09:16 pm",
+    "time_identified": "2026-12-02 15:47:06"
   }
 ]
