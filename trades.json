@@ -1,15 +1,28 @@
 [
   {
-    "id": "NASDAQ_5M_Trendline_27350.50_27239.79_27553.00",
-    "symbol": "NASDAQ",
+    "id": "S&P500_15M_Trendline_7419.75_7450.12_7328.65",
+    "symbol": "S&P500",
+    "timeframe": "15M",
+    "strategy": "Trendline",
+    "signal": "SELL",
+    "entry": "7419.75",
+    "sl": "7450.12",
+    "tp": "7328.65",
+    "status": "Active",
+    "trade_time": "03 Dec 11:01 pm",
+    "time_identified": "2026-12-03 17:31:26"
+  },
+  {
+    "id": "S&P500_5M_Trendline_7419.75_7422.24_7412.28",
+    "symbol": "S&P500",
     "timeframe": "5M",
     "strategy": "Trendline",
-    "signal": "BUY",
-    "entry": "27350.50",
-    "sl": "27239.79",
-    "tp": "27553.00",
+    "signal": "SELL",
+    "entry": "7419.75",
+    "sl": "7422.24",
+    "tp": "7412.28",
     "status": "Active",
-    "trade_time": "02 Dec 09:16 pm",
-    "time_identified": "2026-12-02 15:47:06"
+    "trade_time": "03 Dec 11:01 pm",
+    "time_identified": "2026-12-03 17:31:26"
   }
 ]
