@@ -91973,5 +91973,18 @@
     "status": "Active",
     "trade_time": "03 Dec 11:01 pm",
     "time_identified": "2026-12-03 17:31:26"
+  },
+  {
+    "id": "S&P500_5M_Trendline_7345.25_7353.46_7320.63",
+    "symbol": "S&P500",
+    "timeframe": "5M",
+    "strategy": "Trendline",
+    "signal": "SELL",
+    "entry": "7345.25",
+    "sl": "7353.46",
+    "tp": "7320.63",
+    "status": "Active",
+    "trade_time": "04 Dec 02:45 pm",
+    "time_identified": "2026-12-04 09:15:33"
   }
 ]
