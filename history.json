@@ -91986,5 +91986,44 @@
     "status": "Active",
     "trade_time": "04 Dec 02:45 pm",
     "time_identified": "2026-12-04 09:15:33"
+  },
+  {
+    "id": "S&P500_1H_Trendline_7320.25_7278.34_7432.25",
+    "symbol": "S&P500",
+    "timeframe": "1H",
+    "strategy": "Trendline",
+    "signal": "BUY",
+    "entry": "7320.25",
+    "sl": "7278.34",
+    "tp": "7432.25",
+    "status": "Active",
+    "trade_time": "04 Dec 11:30 pm",
+    "time_identified": "2026-12-04 18:00:44"
+  },
+  {
+    "id": "GBPUSD_5M_Trendline_1.29951_1.29916_1.30058",
+    "symbol": "GBPUSD",
+    "timeframe": "5M",
+    "strategy": "Trendline",
+    "signal": "BUY",
+    "entry": "1.29951",
+    "sl": "1.29916",
+    "tp": "1.30058",
+    "status": "Active",
+    "trade_time": "04 Dec 11:30 pm",
+    "time_identified": "2026-12-04 18:00:44"
+  },
+  {
+    "id": "GBPUSD_1H_Trendline_1.29951_1.30182_1.29544",
+    "symbol": "GBPUSD",
+    "timeframe": "1H",
+    "strategy": "Trendline",
+    "signal": "SELL",
+    "entry": "1.29951",
+    "sl": "1.30182",
+    "tp": "1.29544",
+    "status": "Active",
+    "trade_time": "04 Dec 11:30 pm",
+    "time_identified": "2026-12-04 18:00:44"
   }
 ]
