@@ -9,21 +9,8 @@
     "sl": "7276.54",
     "tp": "7382.37",
     "status": "Active",
-    "trade_time": "05 Dec 10:54 pm",
-    "time_identified": "2026-12-05 17:24:32"
-  },
-  {
-    "id": "GBPUSD_1H_Trendline_1.29874_1.30156_1.29192",
-    "symbol": "GBPUSD",
-    "timeframe": "1H",
-    "strategy": "Trendline",
-    "signal": "SELL",
-    "entry": "1.29874",
-    "sl": "1.30156",
-    "tp": "1.29192",
-    "status": "Active",
-    "trade_time": "05 Dec 10:54 pm",
-    "time_identified": "2026-12-05 17:24:32"
+    "trade_time": "06 Dec 04:50 am",
+    "time_identified": "2026-12-05 23:20:44"
   },
   {
     "id": "GBPUSD_15M_Trendline_1.29884_1.29850_1.29983",
@@ -35,7 +22,20 @@
     "sl": "1.29850",
     "tp": "1.29983",
     "status": "Active",
-    "trade_time": "05 Dec 10:54 pm",
-    "time_identified": "2026-12-05 17:24:32"
+    "trade_time": "06 Dec 04:50 am",
+    "time_identified": "2026-12-05 23:20:44"
+  },
+  {
+    "id": "GBPUSD_1H_Trendline_1.29874_1.30156_1.29192",
+    "symbol": "GBPUSD",
+    "timeframe": "1H",
+    "strategy": "Trendline",
+    "signal": "SELL",
+    "entry": "1.29874",
+    "sl": "1.30156",
+    "tp": "1.29192",
+    "status": "Active",
+    "trade_time": "06 Dec 04:50 am",
+    "time_identified": "2026-12-05 23:20:44"
   }
 ]
