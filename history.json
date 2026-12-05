@@ -92051,5 +92051,18 @@
     "status": "Active",
     "trade_time": "05 Dec 06:14 am",
     "time_identified": "2026-12-05 00:45:20"
+  },
+  {
+    "id": "S&P500_1H_Trendline_7303.00_7276.54_7382.37",
+    "symbol": "S&P500",
+    "timeframe": "1H",
+    "strategy": "Trendline",
+    "signal": "BUY",
+    "entry": "7303.00",
+    "sl": "7276.54",
+    "tp": "7382.37",
+    "status": "Active",
+    "trade_time": "05 Dec 01:59 pm",
+    "time_identified": "2026-12-05 08:29:53"
   }
 ]

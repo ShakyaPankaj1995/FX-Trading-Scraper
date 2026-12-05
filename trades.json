@@ -1,5 +1,18 @@
 [
   {
+    "id": "S&P500_1H_Trendline_7303.00_7276.54_7382.37",
+    "symbol": "S&P500",
+    "timeframe": "1H",
+    "strategy": "Trendline",
+    "signal": "BUY",
+    "entry": "7303.00",
+    "sl": "7276.54",
+    "tp": "7382.37",
+    "status": "Active",
+    "trade_time": "05 Dec 01:59 pm",
+    "time_identified": "2026-12-05 08:29:53"
+  },
+  {
     "id": "GBPUSD_15M_Trendline_1.29884_1.29850_1.29983",
     "symbol": "GBPUSD",
     "timeframe": "15M",
@@ -9,8 +22,8 @@
     "sl": "1.29850",
     "tp": "1.29983",
     "status": "Active",
-    "trade_time": "05 Dec 06:14 am",
-    "time_identified": "2026-12-05 00:45:20"
+    "trade_time": "05 Dec 01:59 pm",
+    "time_identified": "2026-12-05 08:29:53"
   },
   {
     "id": "GBPUSD_1H_Trendline_1.29874_1.30156_1.29192",
@@ -22,7 +35,7 @@
     "sl": "1.30156",
     "tp": "1.29192",
     "status": "Active",
-    "trade_time": "05 Dec 06:14 am",
-    "time_identified": "2026-12-05 00:45:20"
+    "trade_time": "05 Dec 01:59 pm",
+    "time_identified": "2026-12-05 08:29:53"
   }
 ]
