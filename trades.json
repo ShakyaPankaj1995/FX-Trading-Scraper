@@ -1,16 +1,16 @@
 [
   {
-    "id": "S&P500_1H_Trendline_7303.00_7276.54_7382.37",
-    "symbol": "S&P500",
+    "id": "GBPUSD_1H_Trendline_1.29874_1.30156_1.29192",
+    "symbol": "GBPUSD",
     "timeframe": "1H",
     "strategy": "Trendline",
-    "signal": "BUY",
-    "entry": "7303.00",
-    "sl": "7276.54",
-    "tp": "7382.37",
+    "signal": "SELL",
+    "entry": "1.29874",
+    "sl": "1.30156",
+    "tp": "1.29192",
     "status": "Active",
-    "trade_time": "06 Dec 09:32 am",
-    "time_identified": "2026-12-06 04:02:15"
+    "trade_time": "06 Dec 06:39 pm",
+    "time_identified": "2026-12-06 13:10:04"
   },
   {
     "id": "GBPUSD_15M_Trendline_1.29884_1.29850_1.29983",
@@ -22,20 +22,7 @@
     "sl": "1.29850",
     "tp": "1.29983",
     "status": "Active",
-    "trade_time": "06 Dec 09:31 am",
-    "time_identified": "2026-12-06 04:02:15"
-  },
-  {
-    "id": "GBPUSD_1H_Trendline_1.29874_1.30156_1.29192",
-    "symbol": "GBPUSD",
-    "timeframe": "1H",
-    "strategy": "Trendline",
-    "signal": "SELL",
-    "entry": "1.29874",
-    "sl": "1.30156",
-    "tp": "1.29192",
-    "status": "Active",
-    "trade_time": "06 Dec 09:31 am",
-    "time_identified": "2026-12-06 04:02:15"
+    "trade_time": "06 Dec 06:39 pm",
+    "time_identified": "2026-12-06 13:10:04"
   }
 ]
