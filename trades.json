@@ -1,15 +1,1 @@
-[
-  {
-    "id": "GBPUSD_1H_Trendline_1.29874_1.30156_1.29192",
-    "symbol": "GBPUSD",
-    "timeframe": "1H",
-    "strategy": "Trendline",
-    "signal": "SELL",
-    "entry": "1.29874",
-    "sl": "1.30156",
-    "tp": "1.29192",
-    "status": "Active",
-    "trade_time": "07 Dec 02:45 am",
-    "time_identified": "2026-12-06 21:15:28"
-  }
-]
+[]
