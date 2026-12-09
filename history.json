@@ -92129,5 +92129,31 @@
     "status": "Active",
     "trade_time": "09 Dec 05:03 am",
     "time_identified": "2026-12-08 23:34:14"
+  },
+  {
+    "id": "S&P500_5M_Trendline_7275.00_7281.83_7254.51",
+    "symbol": "S&P500",
+    "timeframe": "5M",
+    "strategy": "Trendline",
+    "signal": "SELL",
+    "entry": "7275.00",
+    "sl": "7281.83",
+    "tp": "7254.51",
+    "status": "Active",
+    "trade_time": "10 Dec 04:17 am",
+    "time_identified": "2026-12-09 22:47:54"
+  },
+  {
+    "id": "GBPUSD_15M_Trendline_1.30494_1.30755_1.29724",
+    "symbol": "GBPUSD",
+    "timeframe": "15M",
+    "strategy": "Trendline",
+    "signal": "SELL",
+    "entry": "1.30494",
+    "sl": "1.30755",
+    "tp": "1.29724",
+    "status": "Active",
+    "trade_time": "10 Dec 04:17 am",
+    "time_identified": "2026-12-09 22:47:54"
   }
 ]
