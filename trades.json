@@ -1,15 +1,1 @@
-[
-  {
-    "id": "USDJPY_1H_Trendline_160.75500_161.01315_160.14200",
-    "symbol": "USDJPY",
-    "timeframe": "1H",
-    "strategy": "Trendline",
-    "signal": "SELL",
-    "entry": "160.75500",
-    "sl": "161.01315",
-    "tp": "160.14200",
-    "status": "Active",
-    "trade_time": "09 Dec 05:03 am",
-    "time_identified": "2026-12-08 23:34:14"
-  }
-]
+[]
