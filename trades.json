@@ -1,28 +1,28 @@
 [
   {
-    "id": "S&P500_5M_Trendline_7275.00_7281.83_7254.51",
+    "id": "NASDAQ_5M_Trendline_26624.25_26661.72_26511.83",
+    "symbol": "NASDAQ",
+    "timeframe": "5M",
+    "strategy": "Trendline",
+    "signal": "SELL",
+    "entry": "26624.25",
+    "sl": "26661.72",
+    "tp": "26511.83",
+    "status": "Active",
+    "trade_time": "10 Dec 04:22 pm",
+    "time_identified": "2026-12-10 10:52:25"
+  },
+  {
+    "id": "S&P500_5M_Trendline_7218.50_7228.76_7196.00",
     "symbol": "S&P500",
     "timeframe": "5M",
     "strategy": "Trendline",
     "signal": "SELL",
-    "entry": "7275.00",
-    "sl": "7281.83",
-    "tp": "7254.51",
+    "entry": "7218.50",
+    "sl": "7228.76",
+    "tp": "7196.00",
     "status": "Active",
-    "trade_time": "10 Dec 04:17 am",
-    "time_identified": "2026-12-09 22:47:54"
-  },
-  {
-    "id": "GBPUSD_15M_Trendline_1.30494_1.30755_1.29724",
-    "symbol": "GBPUSD",
-    "timeframe": "15M",
-    "strategy": "Trendline",
-    "signal": "SELL",
-    "entry": "1.30494",
-    "sl": "1.30755",
-    "tp": "1.29724",
-    "status": "Active",
-    "trade_time": "10 Dec 04:17 am",
-    "time_identified": "2026-12-09 22:47:54"
+    "trade_time": "10 Dec 04:22 pm",
+    "time_identified": "2026-12-10 10:52:25"
   }
 ]
