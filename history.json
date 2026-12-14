@@ -92207,5 +92207,31 @@
     "status": "Active",
     "trade_time": "13 Dec 09:30 pm",
     "time_identified": "2026-12-13 16:00:46"
+  },
+  {
+    "id": "S&P500_1H_Trendline_7103.50_7169.46_6990.50",
+    "symbol": "S&P500",
+    "timeframe": "1H",
+    "strategy": "Trendline",
+    "signal": "SELL",
+    "entry": "7103.50",
+    "sl": "7169.46",
+    "tp": "6990.50",
+    "status": "Active",
+    "trade_time": "14 Dec 11:39 am",
+    "time_identified": "2026-12-14 06:09:49"
+  },
+  {
+    "id": "EURUSD_5M_Trendline_1.07852_1.07819_1.07933",
+    "symbol": "EURUSD",
+    "timeframe": "5M",
+    "strategy": "Trendline",
+    "signal": "BUY",
+    "entry": "1.07852",
+    "sl": "1.07819",
+    "tp": "1.07933",
+    "status": "Active",
+    "trade_time": "14 Dec 11:39 am",
+    "time_identified": "2026-12-14 06:09:49"
   }
 ]
