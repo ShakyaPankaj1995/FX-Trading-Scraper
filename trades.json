@@ -1,15 +1,1 @@
-[
-  {
-    "id": "NASDAQ_15M_Trendline_26327.25_26420.46_26047.63",
-    "symbol": "NASDAQ",
-    "timeframe": "15M",
-    "strategy": "Trendline",
-    "signal": "SELL",
-    "entry": "26327.25",
-    "sl": "26420.46",
-    "tp": "26047.63",
-    "status": "Active",
-    "trade_time": "16 Dec 02:48 pm",
-    "time_identified": "2026-12-16 09:18:38"
-  }
-]
+[]
