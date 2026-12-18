@@ -1,28 +1,15 @@
 [
   {
-    "id": "XAUUSD_15M_Trendline_3676.30_3688.74_3644.20",
+    "id": "XAUUSD_5M_Trendline_3675.10_3678.76_3664.30",
     "symbol": "XAUUSD",
-    "timeframe": "15M",
-    "strategy": "Trendline",
-    "signal": "SELL",
-    "entry": "3676.30",
-    "sl": "3688.74",
-    "tp": "3644.20",
-    "status": "Active",
-    "trade_time": "18 Dec 11:57 pm",
-    "time_identified": "2026-12-18 18:27:21"
-  },
-  {
-    "id": "GBPUSD_5M_Trendline_1.27830_1.27909_1.27655",
-    "symbol": "GBPUSD",
     "timeframe": "5M",
     "strategy": "Trendline",
     "signal": "SELL",
-    "entry": "1.27830",
-    "sl": "1.27909",
-    "tp": "1.27655",
+    "entry": "3675.10",
+    "sl": "3678.76",
+    "tp": "3664.30",
     "status": "Active",
-    "trade_time": "18 Dec 11:57 pm",
-    "time_identified": "2026-12-18 18:27:21"
+    "trade_time": "19 Dec 03:46 am",
+    "time_identified": "2026-12-18 22:16:25"
   }
 ]
