@@ -92402,5 +92402,31 @@
     "status": "Active",
     "trade_time": "18 Dec 07:18 pm",
     "time_identified": "2026-12-18 13:48:54"
+  },
+  {
+    "id": "XAUUSD_15M_Trendline_3676.30_3688.74_3644.20",
+    "symbol": "XAUUSD",
+    "timeframe": "15M",
+    "strategy": "Trendline",
+    "signal": "SELL",
+    "entry": "3676.30",
+    "sl": "3688.74",
+    "tp": "3644.20",
+    "status": "Active",
+    "trade_time": "18 Dec 11:57 pm",
+    "time_identified": "2026-12-18 18:27:21"
+  },
+  {
+    "id": "GBPUSD_5M_Trendline_1.27830_1.27909_1.27655",
+    "symbol": "GBPUSD",
+    "timeframe": "5M",
+    "strategy": "Trendline",
+    "signal": "SELL",
+    "entry": "1.27830",
+    "sl": "1.27909",
+    "tp": "1.27655",
+    "status": "Active",
+    "trade_time": "18 Dec 11:57 pm",
+    "time_identified": "2026-12-18 18:27:21"
   }
 ]
