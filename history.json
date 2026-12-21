@@ -92467,5 +92467,18 @@
     "status": "Active",
     "trade_time": "21 Dec 08:49 am",
     "time_identified": "2026-12-21 03:19:18"
+  },
+  {
+    "id": "GBPUSD_15M_Trendline_1.27841_1.27936_1.27641",
+    "symbol": "GBPUSD",
+    "timeframe": "15M",
+    "strategy": "Trendline",
+    "signal": "SELL",
+    "entry": "1.27841",
+    "sl": "1.27936",
+    "tp": "1.27641",
+    "status": "Active",
+    "trade_time": "21 Dec 04:20 pm",
+    "time_identified": "2026-12-21 10:50:38"
   }
 ]
