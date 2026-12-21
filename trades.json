@@ -1,15 +1,15 @@
 [
   {
-    "id": "GBPUSD_15M_Trendline_1.27841_1.27936_1.27641",
+    "id": "GBPUSD_5M_Trendline_1.27804_1.27831_1.27721",
     "symbol": "GBPUSD",
-    "timeframe": "15M",
+    "timeframe": "5M",
     "strategy": "Trendline",
     "signal": "SELL",
-    "entry": "1.27841",
-    "sl": "1.27936",
-    "tp": "1.27641",
+    "entry": "1.27804",
+    "sl": "1.27831",
+    "tp": "1.27721",
     "status": "Active",
-    "trade_time": "21 Dec 04:20 pm",
-    "time_identified": "2026-12-21 10:50:38"
+    "trade_time": "22 Dec 01:28 am",
+    "time_identified": "2026-12-21 19:59:00"
   }
 ]
