@@ -92493,5 +92493,18 @@
     "status": "Active",
     "trade_time": "22 Dec 01:28 am",
     "time_identified": "2026-12-21 19:59:00"
+  },
+  {
+    "id": "NASDAQ_15M_Trendline_28197.50_28346.20_27972.50",
+    "symbol": "NASDAQ",
+    "timeframe": "15M",
+    "strategy": "Trendline",
+    "signal": "SELL",
+    "entry": "28197.50",
+    "sl": "28346.20",
+    "tp": "27972.50",
+    "status": "Active",
+    "trade_time": "22 Dec 07:28 am",
+    "time_identified": "2026-12-22 01:58:30"
   }
 ]
