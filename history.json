@@ -92519,5 +92519,31 @@
     "status": "Active",
     "trade_time": "22 Dec 01:55 pm",
     "time_identified": "2026-12-22 08:25:56"
+  },
+  {
+    "id": "S&P500_1H_Trendline_7373.50_7362.78_7405.67",
+    "symbol": "S&P500",
+    "timeframe": "1H",
+    "strategy": "Trendline",
+    "signal": "BUY",
+    "entry": "7373.50",
+    "sl": "7362.78",
+    "tp": "7405.67",
+    "status": "Active",
+    "trade_time": "22 Dec 09:35 pm",
+    "time_identified": "2026-12-22 16:05:52"
+  },
+  {
+    "id": "XAUUSD_15M_Trendline_3618.20_3637.53_3583.90",
+    "symbol": "XAUUSD",
+    "timeframe": "15M",
+    "strategy": "Trendline",
+    "signal": "SELL",
+    "entry": "3618.20",
+    "sl": "3637.53",
+    "tp": "3583.90",
+    "status": "Active",
+    "trade_time": "22 Dec 09:35 pm",
+    "time_identified": "2026-12-22 16:05:52"
   }
 ]
