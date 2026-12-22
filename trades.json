@@ -1,15 +1,15 @@
 [
   {
-    "id": "NASDAQ_15M_Trendline_28197.50_28346.20_27972.50",
+    "id": "NASDAQ_1H_Trendline_27934.50_27854.08_28175.76",
     "symbol": "NASDAQ",
-    "timeframe": "15M",
+    "timeframe": "1H",
     "strategy": "Trendline",
-    "signal": "SELL",
-    "entry": "28197.50",
-    "sl": "28346.20",
-    "tp": "27972.50",
+    "signal": "BUY",
+    "entry": "27934.50",
+    "sl": "27854.08",
+    "tp": "28175.76",
     "status": "Active",
-    "trade_time": "22 Dec 07:28 am",
-    "time_identified": "2026-12-22 01:58:30"
+    "trade_time": "22 Dec 01:55 pm",
+    "time_identified": "2026-12-22 08:25:56"
   }
 ]
