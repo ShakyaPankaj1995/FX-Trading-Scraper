@@ -1,28 +1,28 @@
 [
   {
-    "id": "NASDAQ_1H_Trendline_27923.75_28102.64_27577.75",
-    "symbol": "NASDAQ",
-    "timeframe": "1H",
+    "id": "GBPUSD_15M_Trendline_1.27541_1.27577_1.27433",
+    "symbol": "GBPUSD",
+    "timeframe": "15M",
     "strategy": "Trendline",
     "signal": "SELL",
-    "entry": "27923.75",
-    "sl": "28102.64",
-    "tp": "27577.75",
+    "entry": "1.27541",
+    "sl": "1.27577",
+    "tp": "1.27433",
     "status": "Active",
-    "trade_time": "23 Dec 08:36 pm",
-    "time_identified": "2026-12-23 15:06:09"
+    "trade_time": "24 Dec 02:06 am",
+    "time_identified": "2026-12-23 20:36:32"
   },
   {
-    "id": "S&P500_1H_Trendline_7401.00_7423.79_7344.25",
-    "symbol": "S&P500",
-    "timeframe": "1H",
+    "id": "EURUSD_15M_Trendline_1.06815_1.06849_1.06712",
+    "symbol": "EURUSD",
+    "timeframe": "15M",
     "strategy": "Trendline",
     "signal": "SELL",
-    "entry": "7401.00",
-    "sl": "7423.79",
-    "tp": "7344.25",
+    "entry": "1.06815",
+    "sl": "1.06849",
+    "tp": "1.06712",
     "status": "Active",
-    "trade_time": "23 Dec 08:35 pm",
-    "time_identified": "2026-12-23 15:06:09"
+    "trade_time": "24 Dec 02:06 am",
+    "time_identified": "2026-12-23 20:36:32"
   }
 ]
