@@ -1,15 +1,28 @@
 [
   {
-    "id": "USDJPY_1H_Trendline_161.69200_161.83355_161.35800",
-    "symbol": "USDJPY",
+    "id": "NASDAQ_1H_Trendline_27923.75_28102.64_27577.75",
+    "symbol": "NASDAQ",
     "timeframe": "1H",
     "strategy": "Trendline",
     "signal": "SELL",
-    "entry": "161.69200",
-    "sl": "161.83355",
-    "tp": "161.35800",
+    "entry": "27923.75",
+    "sl": "28102.64",
+    "tp": "27577.75",
     "status": "Active",
-    "trade_time": "23 Dec 01:00 pm",
-    "time_identified": "2026-12-23 07:31:12"
+    "trade_time": "23 Dec 08:36 pm",
+    "time_identified": "2026-12-23 15:06:09"
+  },
+  {
+    "id": "S&P500_1H_Trendline_7401.00_7423.79_7344.25",
+    "symbol": "S&P500",
+    "timeframe": "1H",
+    "strategy": "Trendline",
+    "signal": "SELL",
+    "entry": "7401.00",
+    "sl": "7423.79",
+    "tp": "7344.25",
+    "status": "Active",
+    "trade_time": "23 Dec 08:35 pm",
+    "time_identified": "2026-12-23 15:06:09"
   }
 ]
