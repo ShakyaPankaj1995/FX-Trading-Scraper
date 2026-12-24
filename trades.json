@@ -1,1 +1,28 @@
-[]
+[
+  {
+    "id": "GBPUSD_1H_Trendline_1.27845_1.27961_1.27494",
+    "symbol": "GBPUSD",
+    "timeframe": "1H",
+    "strategy": "Trendline",
+    "signal": "SELL",
+    "entry": "1.27845",
+    "sl": "1.27961",
+    "tp": "1.27494",
+    "status": "Active",
+    "trade_time": "24 Dec 07:55 pm",
+    "time_identified": "2026-12-24 14:25:41"
+  },
+  {
+    "id": "EURUSD_1H_Trendline_1.07089_1.07102_1.07051",
+    "symbol": "EURUSD",
+    "timeframe": "1H",
+    "strategy": "Trendline",
+    "signal": "SELL",
+    "entry": "1.07089",
+    "sl": "1.07102",
+    "tp": "1.07051",
+    "status": "Active",
+    "trade_time": "24 Dec 07:55 pm",
+    "time_identified": "2026-12-24 14:25:41"
+  }
+]
