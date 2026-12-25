@@ -9,20 +9,7 @@
     "sl": "28257.05",
     "tp": "28336.84",
     "status": "Active",
-    "trade_time": "25 Dec 01:35 am",
-    "time_identified": "2026-12-24 20:05:27"
-  },
-  {
-    "id": "GBPUSD_1H_Trendline_1.27941_1.27985_1.27809",
-    "symbol": "GBPUSD",
-    "timeframe": "1H",
-    "strategy": "Trendline",
-    "signal": "SELL",
-    "entry": "1.27941",
-    "sl": "1.27985",
-    "tp": "1.27809",
-    "status": "Active",
-    "trade_time": "25 Dec 01:35 am",
-    "time_identified": "2026-12-24 20:05:27"
+    "trade_time": "25 Dec 05:34 am",
+    "time_identified": "2026-12-25 00:04:11"
   }
 ]
