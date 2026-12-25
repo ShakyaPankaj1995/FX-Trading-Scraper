@@ -92779,5 +92779,31 @@
     "status": "Active",
     "trade_time": "25 Dec 11:13 am",
     "time_identified": "2026-12-25 05:43:54"
+  },
+  {
+    "id": "USDJPY_15M_Trendline_161.80000_161.71578_161.98500",
+    "symbol": "USDJPY",
+    "timeframe": "15M",
+    "strategy": "Trendline",
+    "signal": "BUY",
+    "entry": "161.80000",
+    "sl": "161.71578",
+    "tp": "161.98500",
+    "status": "Active",
+    "trade_time": "25 Dec 06:08 pm",
+    "time_identified": "2026-12-25 12:38:56"
+  },
+  {
+    "id": "USDJPY_1H_Trendline_161.80000_161.64496_162.03400",
+    "symbol": "USDJPY",
+    "timeframe": "1H",
+    "strategy": "Trendline",
+    "signal": "BUY",
+    "entry": "161.80000",
+    "sl": "161.64496",
+    "tp": "162.03400",
+    "status": "Active",
+    "trade_time": "25 Dec 06:08 pm",
+    "time_identified": "2026-12-25 12:38:56"
   }
 ]
