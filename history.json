@@ -92753,5 +92753,31 @@
     "status": "Active",
     "trade_time": "25 Dec 01:35 am",
     "time_identified": "2026-12-24 20:05:27"
+  },
+  {
+    "id": "USDJPY_5M_Trendline_161.94099_161.97814_161.83299",
+    "symbol": "USDJPY",
+    "timeframe": "5M",
+    "strategy": "Trendline",
+    "signal": "SELL",
+    "entry": "161.94099",
+    "sl": "161.97814",
+    "tp": "161.83299",
+    "status": "Active",
+    "trade_time": "25 Dec 11:13 am",
+    "time_identified": "2026-12-25 05:43:54"
+  },
+  {
+    "id": "GBPUSD_5M_Trendline_1.27843_1.27899_1.27740",
+    "symbol": "GBPUSD",
+    "timeframe": "5M",
+    "strategy": "Trendline",
+    "signal": "SELL",
+    "entry": "1.27843",
+    "sl": "1.27899",
+    "tp": "1.27740",
+    "status": "Active",
+    "trade_time": "25 Dec 11:13 am",
+    "time_identified": "2026-12-25 05:43:54"
   }
 ]
