@@ -1,28 +1,41 @@
 [
   {
-    "id": "S&P500_15M_Trendline_7469.50_7455.75_7499.75",
-    "symbol": "S&P500",
-    "timeframe": "15M",
+    "id": "XAUUSD_5M_Trendline_3598.80_3589.46_3613.80",
+    "symbol": "XAUUSD",
+    "timeframe": "5M",
     "strategy": "Trendline",
     "signal": "BUY",
-    "entry": "7469.50",
-    "sl": "7455.75",
-    "tp": "7499.75",
+    "entry": "3598.80",
+    "sl": "3589.46",
+    "tp": "3613.80",
     "status": "Active",
-    "trade_time": "28 Dec 11:46 am",
-    "time_identified": "2026-12-28 06:16:39"
+    "trade_time": "28 Dec 10:16 pm",
+    "time_identified": "2026-12-28 16:46:40"
   },
   {
-    "id": "GBPUSD_1H_Trendline_1.27657_1.27549_1.27981",
+    "id": "XAUUSD_1H_Trendline_3598.80_3576.65_3663.40",
+    "symbol": "XAUUSD",
+    "timeframe": "1H",
+    "strategy": "Trendline",
+    "signal": "BUY",
+    "entry": "3598.80",
+    "sl": "3576.65",
+    "tp": "3663.40",
+    "status": "Active",
+    "trade_time": "28 Dec 10:16 pm",
+    "time_identified": "2026-12-28 16:46:40"
+  },
+  {
+    "id": "GBPUSD_1H_Trendline_1.27676_1.27509_1.28180",
     "symbol": "GBPUSD",
     "timeframe": "1H",
     "strategy": "Trendline",
     "signal": "BUY",
-    "entry": "1.27657",
-    "sl": "1.27549",
-    "tp": "1.27981",
+    "entry": "1.27676",
+    "sl": "1.27509",
+    "tp": "1.28180",
     "status": "Active",
-    "trade_time": "28 Dec 11:46 am",
-    "time_identified": "2026-12-28 06:16:39"
+    "trade_time": "28 Dec 10:16 pm",
+    "time_identified": "2026-12-28 16:46:40"
   }
 ]
