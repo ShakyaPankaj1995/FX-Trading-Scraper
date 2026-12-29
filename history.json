@@ -92909,5 +92909,18 @@
     "status": "Active",
     "trade_time": "29 Dec 06:18 am",
     "time_identified": "2026-12-29 00:49:15"
+  },
+  {
+    "id": "USDJPY_1H_Trendline_162.63100_163.02939_161.71700",
+    "symbol": "USDJPY",
+    "timeframe": "1H",
+    "strategy": "Trendline",
+    "signal": "SELL",
+    "entry": "162.63100",
+    "sl": "163.02939",
+    "tp": "161.71700",
+    "status": "Active",
+    "trade_time": "29 Dec 09:28 pm",
+    "time_identified": "2026-12-29 15:58:18"
   }
 ]
