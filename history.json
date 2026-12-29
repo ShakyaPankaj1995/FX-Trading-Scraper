@@ -92922,5 +92922,31 @@
     "status": "Active",
     "trade_time": "29 Dec 09:28 pm",
     "time_identified": "2026-12-29 15:58:18"
+  },
+  {
+    "id": "S&P500_5M_Trendline_7452.75_7462.51_7438.00",
+    "symbol": "S&P500",
+    "timeframe": "5M",
+    "strategy": "Trendline",
+    "signal": "SELL",
+    "entry": "7452.75",
+    "sl": "7462.51",
+    "tp": "7438.00",
+    "status": "Active",
+    "trade_time": "30 Dec 03:30 am",
+    "time_identified": "2026-12-29 22:00:50"
+  },
+  {
+    "id": "USDJPY_1H_Trendline_162.74800_162.99960_161.99320",
+    "symbol": "USDJPY",
+    "timeframe": "1H",
+    "strategy": "Trendline",
+    "signal": "SELL",
+    "entry": "162.74800",
+    "sl": "162.99960",
+    "tp": "161.99320",
+    "status": "Active",
+    "trade_time": "30 Dec 03:30 am",
+    "time_identified": "2026-12-29 22:00:50"
   }
 ]
