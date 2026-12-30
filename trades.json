@@ -1,28 +1,28 @@
 [
   {
-    "id": "S&P500_5M_Trendline_7452.75_7462.51_7438.00",
+    "id": "S&P500_5M_Trendline_7461.75_7463.55_7456.34",
     "symbol": "S&P500",
     "timeframe": "5M",
     "strategy": "Trendline",
     "signal": "SELL",
-    "entry": "7452.75",
-    "sl": "7462.51",
-    "tp": "7438.00",
+    "entry": "7461.75",
+    "sl": "7463.55",
+    "tp": "7456.34",
     "status": "Active",
-    "trade_time": "30 Dec 03:30 am",
-    "time_identified": "2026-12-29 22:00:50"
+    "trade_time": "30 Dec 08:00 am",
+    "time_identified": "2026-12-30 02:30:31"
   },
   {
-    "id": "USDJPY_1H_Trendline_162.74800_162.99960_161.99320",
+    "id": "USDJPY_1H_Trendline_162.74100_162.98653_162.00440",
     "symbol": "USDJPY",
     "timeframe": "1H",
     "strategy": "Trendline",
     "signal": "SELL",
-    "entry": "162.74800",
-    "sl": "162.99960",
-    "tp": "161.99320",
+    "entry": "162.74100",
+    "sl": "162.98653",
+    "tp": "162.00440",
     "status": "Active",
-    "trade_time": "30 Dec 03:30 am",
-    "time_identified": "2026-12-29 22:00:50"
+    "trade_time": "30 Dec 08:00 am",
+    "time_identified": "2026-12-30 02:30:31"
   }
 ]
