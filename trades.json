@@ -1,15 +1,1 @@
-[
-  {
-    "id": "EURUSD_15M_Trendline_1.06011_1.06255_1.05619",
-    "symbol": "EURUSD",
-    "timeframe": "15M",
-    "strategy": "Trendline",
-    "signal": "SELL",
-    "entry": "1.06011",
-    "sl": "1.06255",
-    "tp": "1.05619",
-    "status": "Active",
-    "trade_time": "31 Dec 04:09 pm",
-    "time_identified": "2026-12-31 10:39:30"
-  }
-]
+[]
