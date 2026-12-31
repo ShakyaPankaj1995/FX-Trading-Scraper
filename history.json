@@ -93013,5 +93013,31 @@
     "status": "Active",
     "trade_time": "31 Dec 04:09 pm",
     "time_identified": "2026-12-31 10:39:30"
+  },
+  {
+    "id": "GBPUSD_5M_Trendline_1.26772_1.26799_1.26690",
+    "symbol": "GBPUSD",
+    "timeframe": "5M",
+    "strategy": "Trendline",
+    "signal": "SELL",
+    "entry": "1.26772",
+    "sl": "1.26799",
+    "tp": "1.26690",
+    "status": "Active",
+    "trade_time": "01 Jan 04:58 am",
+    "time_identified": "2026-12-31 23:28:55"
+  },
+  {
+    "id": "GBPUSD_15M_Trendline_1.26772_1.26626_1.27207",
+    "symbol": "GBPUSD",
+    "timeframe": "15M",
+    "strategy": "Trendline",
+    "signal": "BUY",
+    "entry": "1.26772",
+    "sl": "1.26626",
+    "tp": "1.27207",
+    "status": "Active",
+    "trade_time": "01 Jan 04:58 am",
+    "time_identified": "2026-12-31 23:28:55"
   }
 ]
